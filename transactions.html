@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transactions</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Transactions</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="customers.html">Customers</a>
+            <a href="employees.html">Employees</a>
+            <a href="suppliers.html">Suppliers</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Transaction List</h2>
+        <table id="transactionTable">
+            <thead>
+                <tr>
+                    <th>Transaction ID</th>
+                    <th>Customer ID</th>
+                    <th>Employee ID</th>
+                    <th>Transaction Date</th>
+                    <th>Total Amount</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Dynamically populated rows -->
+            </tbody>
+        </table>
+
+        <h2>Add New Transaction</h2>
+        <form action="add_transaction.php" method="POST">
+            <input type="text" name="transactionID" placeholder="Transaction ID">
+            <input type="text" name="customerID" placeholder="Customer ID">
+            <input type="text" name="employeeID" placeholder="Employee ID">
+            <input type="date" name="transactionDate" placeholder="Transaction Date">
+            <input type="number" name="totalAmount" placeholder="Total Amount">
+            <button type="submit">Add Transaction</button>
+        </form>
+        
+    </main>
+    <script src="js/transactions.js"></script>
+</body>
+</html>
